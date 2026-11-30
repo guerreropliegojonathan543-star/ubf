@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<title>U.B.F. — Última Batalla Final</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div id="flash"></div>
+<button id="musicBtn" class="music" type="button">Música: NO</button>
+
+<main>
+  <!-- 1. CAJA DE REGALO -->
+  <section id="s1" class="screen active">
+    <div class="wrap">
+      <div class="gift" id="gift">
+        <div class="halo"></div>
+        <div class="light"></div>
+        <div class="body"><span class="rb"></span></div>
+        <div class="lid"><span class="rb"></span>
+          <div class="bow"><i class="l1"></i><i class="l2"></i><b></b></div>
+        </div>
+      </div>
+      <p class="cap">UN RECONOCIMIENTO ESPECIAL TE ESPERA</p>
+      <button id="openBtn" class="gold" type="button">ABRIR REGALO</button>
+    </div>
+  </section>
+
+  <!-- 2. CARTA -->
+  <section id="s2" class="screen">
+    <div class="wrap">
+      <article class="letter">
+        <h1>U.B.F. — ÚLTIMA BATALLA FINAL</h1>
+        <h2>UNA CARTA PARA TI</h2>
+        <p class="nick" id="letterNick"></p>
+        <div class="txt">
+          <p>Hoy queremos dedicarte unas palabras.</p>
+          <p>Formaste parte de una comunidad que compartió partidas, momentos, desafíos y recuerdos dentro de Blood Strike.</p>
+          <p>Cada jugador dejó algo en esta historia. Tu presencia también fue parte de ella.</p>
+          <p>Aunque esta etapa esté llegando a su final, los momentos que compartimos permanecerán en nuestra memoria.</p>
+          <p>Gracias por formar parte de esta última batalla.</p>
+          <p class="em">Las partidas terminan, pero los recuerdos permanecen.</p>
+        </div>
+        <p class="sign">Atentamente, J.G.P.<br><span>Organizador de U.B.F.</span></p>
+      </article>
+      <button id="discoverBtn" class="gold" type="button">DESCUBRIR MI DIPLOMA</button>
+    </div>
+  </section>
+
+  <!-- 3. DIPLOMA -->
+  <section id="s3" class="screen">
+    <div class="rays"></div>
+    <div class="wrap">
+      <figure class="diploma" id="diploma">
+        <img id="dipImg" alt="Diploma de reconocimiento" decoding="async">
+        <figcaption id="dipMissing" hidden>Falta la imagen del diploma. Revisa el nombre del archivo en config.js</figcaption>
+      </figure>
+      <div class="row">
+        <button id="zoomBtn" class="gold" type="button">VER DIPLOMA EN GRANDE</button>
+        <a id="saveBtn" class="gold" download>GUARDAR MI DIPLOMA</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="bad" class="screen">
+    <div class="wrap"><p class="cap">Este enlace no es válido.<br>Escanea de nuevo tu código QR.</p></div>
+  </section>
+</main>
+
+<!-- AMPLIAR -->
+<div id="zoom" hidden>
+  <button id="zoomClose" class="gold small" type="button">CERRAR</button>
+  <p class="hint">Toca la imagen para acercar o alejar. Gira el teléfono para verla mejor.</p>
+  <div class="pan"><img id="zoomImg" alt="Diploma ampliado"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
